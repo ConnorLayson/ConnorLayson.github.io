@@ -1,7 +1,7 @@
 /* General tags */
 body {
-    background-image: url("images/background.png");
-    background-size: 100%;
+    background-image: url("img/inTheStars.gif");
+    
 }
 p {
     font-size: 30px;
@@ -24,6 +24,13 @@ button {
 button:hover {
     background-color: RoyalBlue;
 }
+table {
+    table-layout: fixed;
+    width: 100%
+}
+em {
+    color: goldenrod;
+}
 
 /* General classes & ids */
 .images {
@@ -37,48 +44,32 @@ button:hover {
 }
 
 /* Main content */
-.main img{
-    height: 60;
-}
 .main {
     border-style: solid;
-    border-color: black;
-    border-width: 1px;
+    border-color: white;
+    border-width: 3px;
     padding-left: 2px;
     padding-right: 2px;
     text-align: center;
-    background-color: white;
-}
-
-/* Klopzo Korner */
-.Klopzo_Korner {
-    display: grid;
-    align-items: center; 
-    grid-template-columns: 1fr 1fr 1fr;
-    column-gap: 5px;
+    background-color: black;
+    text-align: center;
     margin-left: 25%;
-}
-.Klopzo_Korner p {
-    font-size: 35px;
-    border-style: solid;
-    border-width: 2;
-    border-color: black;
-    border-radius: 15px;
-    background-color: white;
-}
-.Klopzo_Korner img {
-    width: 200px;
+    width: 50%;
+    color: white;
 }
 
 /* Navigation */
 #Navbar {
+    width: 50%;
     border-style: solid;
-    border-width: 2px;
+    border-width: 3px;
+    border-color: white;
     padding-bottom: 10px;
     padding-left: 5px;
     padding-right: 5px;
-    background-color: #5CE0C6;
+    background-color: #4E9C67;
     text-align: center;
+    margin-left: 25%;
 }
 #Navbar img {
     float: left;
@@ -91,18 +82,22 @@ button:hover {
     padding-top: 5px;
     padding-left: 5px;
     padding-right: 5px;
-    background-color: #362B27;
+    background-color: #1C1100;
     text-decoration: none;
     color: white;
     transition: 500ms;
 }
 #Navbar a:hover {
-    background-color: #E07F5C;
-    color: black;
+    background-color: #4B2671;
     font-size: 25px;
 }
 
 /* Starting here is page-specific code*/
+
+    /* resume */
+.resume img {
+    width: 25%;
+}
 
     /* Blog */
 .blog summary{
@@ -126,12 +121,12 @@ button:hover {
     padding-top: 5px;
     padding-left: 5px;
     padding-right: 5px;
-    background-color: #8B7168;
+    background-color: #4B2671;
     text-decoration: none;
     color: white;
     transition: 500ms;
 }
 .proj:hover {
-    background-color: #6AA196;
+    background-color: #4E9C67;
     color: black;
 }
